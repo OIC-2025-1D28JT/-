@@ -1,38 +1,27 @@
-# Hi, I'm Ko 👋
+# こんにちは、Koです 👋
 
-IT Student at Osaka Information Computer College (OIC)
+大阪情報コンピュータ専門学校（OIC）の学生です。
 
-## Skills
-  - C#
-  - WPF
-  - SQL Server
-  - Git/GitHub
-  - HTML/CSS
-  - JavaScript
+## スキル
+- C#
+- WPF
+- SQL Server
+- Git / GitHub
+- HTML / CSS
+- JavaScript
 
-## Projects
+## 制作実績
 
-  ### POS System
-    - Developed with C# WPF and SQL Server
-    - Product Search
-    - Cart Management
-    - Sales History
-  
-  ### Coffee Shop App
-    - WPF Application
-    - Cart Function
-    - Order History
-    - Modern UI Design
-  
-  ### BMI Calculator
-    - HTML
-    - CSS
-    - JavaScript
+### POSシステム
+- C#、WPF、SQL Server を使用して開発
+- 商品検索機能
+- カート管理機能
+- 売上履歴管理
 
-## Languages
-  - Burmese (Native)
-  - Japanese (JLPT N2 Studying)
-  - English
+### コーヒーショップアプリ
+- WPFアプリケーション
+- カート機能
+- 注文履歴機能
 
-## Career Goal
-    Aspiring Software Engineer seeking opportunities in application development and system engineering.
+## 目標
+ソフトウェアエンジニアを目指しています。
